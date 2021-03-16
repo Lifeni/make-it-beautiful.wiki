@@ -12,6 +12,6 @@ See: [queryFileType.ts](https://github.com/Lifeni/make-it-beautiful/blob/master/
 
 ### Why does the save button not appear on some pages?
 
-Due to the Content Security Policy (CSP), some sites do not trigger the save dialog and need to be saved manually (<kbd>Ctrl</kbd> + <kbd>S</kbd> or right-click menu save).
+Due to the Content Security Policy (CSP), some sites cannot trigger the save dialog, so you need to save manually (use <kbd>Ctrl</kbd> + <kbd>S</kbd> or right-click menu to save).
 
 For sites where the save button does not appear see [queryCSPDomain.ts](https://github.com/Lifeni/make-it-beautiful/blob/master/src/utils/queryCSPDomain.ts).
