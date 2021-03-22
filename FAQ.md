@@ -1,3 +1,11 @@
+### Why did I write this extension?
+
+When writing a front-end/back-end project, I often use a browser to view the data returned by an API (I know there's Postman, I'm just too lazy to use it), and very often the data returned is JSON, but it's not formatted and all the characters are crammed together, making it hard to read.
+
+I have also used other similar extensions, such as [tulios/json-viewer](https://github.com/tulios/json-viewer), but most of them do not look good, it just so happens that I also want to make a browser extension to try, so I made such an extension.
+
+Translated with www.DeepL.com/Translator (free version)
+
 ### Why not support the Firefox browser?
 
 Because the core function provided by this extension is included in the Firefox.
@@ -16,7 +24,7 @@ For sites where the save button does not appear see [queryCSPDomain.ts](https://
 
 Because the search that comes with the browser (<kbd>Ctrl</kbd> + <kbd>F</kbd>) is good enough for most needs.
 
-## Why are there two versions of manifest files, v2 and v3?
+### Why are there two versions of manifest files, v2 and v3?
 
 v3 is the next version of the Chromium extension platform, but it seems that the Microsoft Edge extension store does not support v3, so the project provides the v2 version of the manifest for the Microsoft Edge extension store.
 
