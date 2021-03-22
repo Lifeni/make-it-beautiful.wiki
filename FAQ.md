@@ -15,3 +15,9 @@ For sites where the save button does not appear see [queryCSPDomain.ts](https://
 ### Why is there no search function?
 
 Because the search that comes with the browser (<kbd>Ctrl</kbd> + <kbd>F</kbd>) is good enough for most needs.
+
+## Why are there two versions of manifest files, v2 and v3?
+
+v3 is the next version of the Chromium extension platform, but it seems that the Microsoft Edge extension store does not support v3, so the project provides the v2 version of the manifest for the Microsoft Edge extension store.
+
+There is no difference in functionality between the v3 and v2 versions of the extension, so if you don't know which version to download, then download the v2 version.
