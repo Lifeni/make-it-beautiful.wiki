@@ -4,8 +4,6 @@ When writing a front-end/back-end project, I often use a browser to view the dat
 
 I have also used other similar extensions, such as [tulios/json-viewer](https://github.com/tulios/json-viewer), but most of them do not look good, it just so happens that I also want to make a browser extension to try, so I made such an extension.
 
-Translated with www.DeepL.com/Translator (free version)
-
 ### Why not support the Firefox browser?
 
 Because the core function provided by this extension is included in the Firefox.
