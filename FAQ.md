@@ -30,6 +30,8 @@ If you want to add other languages supported by CodeMirror, you can let me know 
 
 Due to the Content Security Policy (CSP), some sites do not trigger the save dialog, so you need to save manually (for Windows users, use <kbd>Ctrl</kbd> <kbd>S</kbd> or the right-click menu and select Save As).
 
+In addition, due to the limitation of CSP, it may not be possible to save the temporarily edited file (manually saved unmodified file), but the text copy function is not affected, so you can copy it and save it manually.
+
 For sites where the save button does not appear see [queryCSPDomain.ts](https://github.com/Lifeni/make-it-beautiful/blob/master/src/utils/queryCSPDomain.ts).
 
 #### Why is there no search function?
