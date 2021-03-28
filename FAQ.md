@@ -28,9 +28,7 @@ If you want to add other languages supported by CodeMirror, you can let me know 
 
 ### Why does the save button not appear on some pages?
 
-Due to the Content Security Policy (CSP), some sites cannot trigger the save dialog. 
-
-So you need to save manually (use <kbd>Ctrl</kbd> <kbd>S</kbd> or right-click menu to save).
+Due to the Content Security Policy (CSP), some sites do not trigger the save dialog, so you need to save manually (for Windows users, use <kbd>Ctrl</kbd> <kbd>S</kbd> or the right-click menu and select Save As).
 
 For sites where the save button does not appear see [queryCSPDomain.ts](https://github.com/Lifeni/make-it-beautiful/blob/master/src/utils/queryCSPDomain.ts).
 
