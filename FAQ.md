@@ -2,11 +2,11 @@
 
 - [Why did I write this extension?](#why-did-i-write-this-extension)
 - [Where to download?](#where-to-download)
+- [Why are there two versions of manifest files, v2 and v3?](#why-are-there-two-versions-of-manifest-files-v2-and-v3)
 - [Which languages are supported for code highlighting?](#which-languages-are-supported-for-code-highlighting)
 - [Why does the save button not appear on some pages?](#why-does-the-save-button-not-appear-on-some-pages)
 - [Why is there no search function?](#why-is-there-no-search-function)
 - [Why not support the Firefox browser?](#why-not-support-the-firefox-browser)
-- [Why are there two versions of manifest files, v2 and v3?](#why-are-there-two-versions-of-manifest-files-v2-and-v3)
 
 ### Why did I write this extension?
 
@@ -19,6 +19,12 @@ I have also used other similar extensions, such as [tulios/json-viewer](https://
 For Microsoft Edge, you can search for `Make It Beautiful` directly in the app store or [click here to download](https://microsoftedge.microsoft.com/addons/detail/make-it-beautiful/jjgkadobhgomjcppaojffnlooknkkodd).
 
 For Chrome and other Chromium browsers, you can go to [Release](https://github.com/Lifeni/make-it-beautiful/releases) to download the zip file for installation.
+
+### Why are there two versions of manifest files, v2 and v3?
+
+v3 is the next version of the Chromium extension platform, but it seems that the Microsoft Edge extension store does not support v3, so the project provides the v2 version of the manifest for the Microsoft Edge extension store.
+
+There is no difference in functionality between the v3 and v2 versions of the extension, so if you don't know which version to download, then download the v2 version.
 
 ### Which languages are supported for code highlighting?
 
@@ -41,9 +47,3 @@ Because the search that comes with the browser (<kbd>Ctrl</kbd> <kbd>F</kbd>) is
 ### Why not support the Firefox browser?
 
 Because the core function provided by this extension is included in the Firefox.
-
-### Why are there two versions of manifest files, v2 and v3?
-
-v3 is the next version of the Chromium extension platform, but it seems that the Microsoft Edge extension store does not support v3, so the project provides the v2 version of the manifest for the Microsoft Edge extension store.
-
-There is no difference in functionality between the v3 and v2 versions of the extension, so if you don't know which version to download, then download the v2 version.
